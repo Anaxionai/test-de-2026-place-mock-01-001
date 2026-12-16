@@ -1,0 +1,3 @@
+# Module 1 — One day, three rounds
+
+A full rehearsal of a campus placement drive in one day, from 9:30 to 3:30. Round 1 is a test of 30 multiple-choice questions on programming, Python and SQL, followed by a review of the questions most students missed. Round 2 is a coding round of 90 minutes with six problems, from easy to hard. Round 3 is an interview in groups of three, where every student is the candidate, the interviewer and the note-taker once. At the end each student has a result out of 100 and knows what to practise first. It can follow the three days of Placement Advanced or be taken alone by students who know Python and SQL basics. It is practice: it does not copy the test of any company, and it has no aptitude section.
